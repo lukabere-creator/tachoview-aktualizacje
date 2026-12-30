@@ -1,7 +1,7 @@
 {
- "versionCode": 90,
- "version": "0.90",
- "file": "TachoView-0.90.apk",
- "sha256": "b7b7a86da2823bb208cddcce20344eee78c3c09744c844b39c19cc398a37324f",
- "notes": "Lizak z orientacyjną kwotą mandatu nad radiowozem"
+ "versionCode": 91,
+ "version": "0.91",
+ "file": "TachoView-0.91.apk",
+ "sha256": "9bd6b17b4b28726be37aa7bcebb9579c962b121251b5db5ce723d848cba04b1a",
+ "notes": "Stawki mandatow: NL, BE, LU, CH, DK, SE, NO"
 }

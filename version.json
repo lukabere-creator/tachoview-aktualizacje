@@ -1,7 +1,7 @@
 {
- "versionCode": 91,
- "version": "0.91",
- "file": "TachoView-0.91.apk",
- "sha256": "9bd6b17b4b28726be37aa7bcebb9579c962b121251b5db5ce723d848cba04b1a",
- "notes": "Stawki mandatow: NL, BE, LU, CH, DK, SE, NO"
+ "versionCode": 92,
+ "version": "0.92",
+ "file": "TachoView-0.92.apk",
+ "sha256": "e955205d6140d8e77975cead3ef69e37a044b2ba2515fb5fed4fa77827e0d8b7",
+ "notes": "Poprawiony test pobierania karty"
 }

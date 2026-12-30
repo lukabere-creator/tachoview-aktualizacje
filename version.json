@@ -1,7 +1,7 @@
 {
- "versionCode": 104,
- "version": "1.04",
- "file": "TachoView-1.04.apk",
- "sha256": "265c64af2eda768eb4fa019b8dc43680a3d67ebcd3a651974ee57348284f6ebc",
- "notes": "Dziennik diet: przekroczenia granic z pliku karty kierowcy (po pobraniu karty albo z pliku .ddd)."
+ "versionCode": 105,
+ "version": "1.05",
+ "file": "TachoView-1.05.apk",
+ "sha256": "2d6d819f3aa002aa1f70b7bf8728bc134ee184fa5375c892e723c066ca068b11",
+ "notes": "Dziennik diet: wyjazdy tworzą się same, od wyjazdu z Polski do powrotu."
 }

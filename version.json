@@ -1,7 +1,7 @@
 {
- "versionCode": 105,
- "version": "1.05",
- "file": "TachoView-1.05.apk",
- "sha256": "2d6d819f3aa002aa1f70b7bf8728bc134ee184fa5375c892e723c066ca068b11",
- "notes": "Dziennik diet: wyjazdy tworzą się same, od wyjazdu z Polski do powrotu."
+ "versionCode": 106,
+ "version": "1.06",
+ "file": "TachoView-1.06.apk",
+ "sha256": "5c4754c7037371b9f495cd93eaa8130676f30d0df6ba68966f4f6f036577bfbb",
+ "notes": "Mapa: prostsze rysowanie (poprawka zamykania programu) i opis błędu po nieoczekiwanym zamknięciu. Dziennik: wyjazdy tworzą się same."
 }

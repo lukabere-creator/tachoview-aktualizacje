@@ -1,7 +1,7 @@
 {
- "versionCode": 79,
- "version": "0.79",
- "file": "TachoView-0.79.apk",
- "sha256": "da309f18b3f4d02689fb4069f86018860c8cd3f457614dbd36160f6aed6cb82b",
- "notes": "Nagłówek firmy na CMR dodawany z pliku"
+ "versionCode": 80,
+ "version": "0.80",
+ "file": "TachoView-0.80.apk",
+ "sha256": "4b3b89653cd5540912500f950d5307b0f975a866af96852fd4188f8888b08563",
+ "notes": "CMR: przyciski Drukuj i Wyczyść dane"
 }

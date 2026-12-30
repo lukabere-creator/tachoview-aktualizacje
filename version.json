@@ -1,7 +1,7 @@
 {
- "versionCode": 86,
- "version": "0.86",
- "file": "TachoView-0.86.apk",
- "sha256": "7760324dc45a84a4fe2c0fe99e12a9e85e4a1d3a2d6d3c762fa3b5d86317c618",
- "notes": "Dziennik: podgląd zestawienia diet z wyborem dat, druk / PDF, historia wyjazdów"
+ "versionCode": 87,
+ "version": "0.87",
+ "file": "TachoView-0.87.apk",
+ "sha256": "d1d2274ec22d2d28cb8f31019e57e8fda2987f5424d85c0f69eaf5ade9cc456b",
+ "notes": "Zakładka Przerwa mieści się na ekranie bez przewijania"
 }

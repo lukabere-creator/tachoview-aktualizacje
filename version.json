@@ -1,7 +1,7 @@
 {
- "versionCode": 101,
- "version": "1.01",
- "file": "TachoView-1.01.apk",
- "sha256": "bc525a42be01b63aa98f42e13c9e7963b6e60accc96b3708e08ea6ce002f7f25",
- "notes": "Czat: imię z karty kierowcy i numer rejestracyjny wstawiają się same."
+ "versionCode": 102,
+ "version": "1.02",
+ "file": "TachoView-1.02.apk",
+ "sha256": "0855955749b55e642ec8c268e710087ada587aafd08f34621c12899fbf16cfee",
+ "notes": "Pobieranie całej karty kierowcy do pliku .ddd (koło zębate → Tachograf)."
 }

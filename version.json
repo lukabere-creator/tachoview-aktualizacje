@@ -1,7 +1,7 @@
 {
- "versionCode": 95,
- "version": "0.95",
- "file": "TachoView-0.95.apk",
- "sha256": "13c4848781374829583dbdca09bacfdbc9fe5ed5d8c531a3bb3e272fbd8ae822",
- "notes": "Trasa: wszystkie odcinki liczone ze wspolrzednych z planu"
+ "versionCode": 96,
+ "version": "0.96",
+ "file": "TachoView-0.96.apk",
+ "sha256": "4ce47e7a53eac07ea7ca393ccccbbdbaf631f6beb8bde4bf24015f369e620b16",
+ "notes": "Trasa: rozpoznawanie wszystkich punktow planu, zapasowy serwer map"
 }

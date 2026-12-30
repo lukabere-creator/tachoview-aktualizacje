@@ -1,7 +1,7 @@
 {
- "versionCode": 87,
- "version": "0.87",
- "file": "TachoView-0.87.apk",
- "sha256": "d1d2274ec22d2d28cb8f31019e57e8fda2987f5424d85c0f69eaf5ade9cc456b",
- "notes": "Zakładka Przerwa mieści się na ekranie bez przewijania"
+ "versionCode": 88,
+ "version": "0.88",
+ "file": "TachoView-0.88.apk",
+ "sha256": "75a06ec6b69550f740372f795d37d39c649e9629ee234961d8c78b4b3a6a39f9",
+ "notes": "Przerwa: pierścień tej samej wielkości co w zakładce Jazda"
 }

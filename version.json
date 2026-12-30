@@ -1,7 +1,7 @@
 {
- "versionCode": 97,
- "version": "0.97",
- "file": "TachoView-0.97.apk",
- "sha256": "f302b979e960efc6e1360d9e06bd0d6b5bfaa5fcb503f0418cb6b46e219c4907",
- "notes": "Parkingi: ponawianie, gdy serwer map jest przeciazony"
+ "versionCode": 98,
+ "version": "0.98",
+ "file": "TachoView-0.98.apk",
+ "sha256": "d534bdd41572f457c10e6969d9698b94e5a5a72647d53eab295fc5a56f37ddf0",
+ "notes": "Flaga kraju z telefonu; mniej zapytan o limit predkosci i lepsze korzystanie z zapasowego serwera"
 }

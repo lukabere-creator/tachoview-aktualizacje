@@ -1,7 +1,7 @@
 {
- "versionCode": 94,
- "version": "0.94",
- "file": "TachoView-0.94.apk",
- "sha256": "09edde30eb1f2de82b9cbac6b44484ea73d6cce8b4c8b8491e0fe2ba887bae9a",
- "notes": "Trasa: km do najblizszego punktu wg drogi od Twojej pozycji"
+ "versionCode": 95,
+ "version": "0.95",
+ "file": "TachoView-0.95.apk",
+ "sha256": "13c4848781374829583dbdca09bacfdbc9fe5ed5d8c531a3bb3e272fbd8ae822",
+ "notes": "Trasa: wszystkie odcinki liczone ze wspolrzednych z planu"
 }

@@ -1,7 +1,7 @@
 {
- "versionCode": 82,
- "version": "0.82",
- "file": "TachoView-0.82.apk",
- "sha256": "3367a3e5a2b00320b1547a0fedde3ffc116ff30cb577cd67a32d57a5c9d61e21",
- "notes": "Diety dzień po dniu według kraju z najdłuższym pobytem, stawki z rozporządzenia, kurs średni NBP"
+ "versionCode": 83,
+ "version": "0.83",
+ "file": "TachoView-0.83.apk",
+ "sha256": "d3f9ff55cb3b66ba535479a4d9f70ac71459005fe1cbfa0a7e6c207a348ea0a8",
+ "notes": "Poprawka: pobieranie kursów NBP"
 }

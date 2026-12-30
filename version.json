@@ -1,7 +1,7 @@
 {
- "versionCode": 92,
- "version": "0.92",
- "file": "TachoView-0.92.apk",
- "sha256": "e955205d6140d8e77975cead3ef69e37a044b2ba2515fb5fed4fa77827e0d8b7",
- "notes": "Poprawiony test pobierania karty"
+ "versionCode": 93,
+ "version": "0.93",
+ "file": "TachoView-0.93.apk",
+ "sha256": "0d4550b1ce5ed750703211679eb25fa101ad6358d1e5dfee44f41adea3dbf64d",
+ "notes": "Trasa: przycisk Przelicz jeszcze raz"
 }

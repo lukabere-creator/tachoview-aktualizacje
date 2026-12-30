@@ -1,7 +1,7 @@
 {
- "versionCode": 81,
- "version": "0.81",
- "file": "TachoView-0.81.apk",
- "sha256": "ced4347c010cc7507d01cd9ca3557ed27520bd201a96bde22d839509d77bf726",
- "notes": "Komunikaty głosowe, dziennik wyjazdu i diety (Excel), strefy ekologiczne, czas na ekranie blokady"
+ "versionCode": 82,
+ "version": "0.82",
+ "file": "TachoView-0.82.apk",
+ "sha256": "3367a3e5a2b00320b1547a0fedde3ffc116ff30cb577cd67a32d57a5c9d61e21",
+ "notes": "Diety dzień po dniu według kraju z najdłuższym pobytem, stawki z rozporządzenia, kurs średni NBP"
 }

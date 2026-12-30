@@ -1,7 +1,7 @@
 {
- "versionCode": 98,
- "version": "0.98",
- "file": "TachoView-0.98.apk",
- "sha256": "d534bdd41572f457c10e6969d9698b94e5a5a72647d53eab295fc5a56f37ddf0",
- "notes": "Flaga kraju z telefonu; mniej zapytan o limit predkosci i lepsze korzystanie z zapasowego serwera"
+ "versionCode": 99,
+ "version": "0.99",
+ "file": "TachoView-0.99.apk",
+ "sha256": "703bcee391a0326cbaf7f9b08a9ed92514af1e2e9d6de24b04e8b3dfbb992d85",
+ "notes": "Nowość: Czat firmowy dla kolegów (do 5 osób). Dyktowanie w czasie jazdy, szybkie przyciski z pozycją GPS. Ustawienia są teraz pod kołem zębatym."
 }

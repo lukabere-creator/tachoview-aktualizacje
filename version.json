@@ -1,7 +1,7 @@
 {
- "versionCode": 93,
- "version": "0.93",
- "file": "TachoView-0.93.apk",
- "sha256": "0d4550b1ce5ed750703211679eb25fa101ad6358d1e5dfee44f41adea3dbf64d",
- "notes": "Trasa: przycisk Przelicz jeszcze raz"
+ "versionCode": 94,
+ "version": "0.94",
+ "file": "TachoView-0.94.apk",
+ "sha256": "09edde30eb1f2de82b9cbac6b44484ea73d6cce8b4c8b8491e0fe2ba887bae9a",
+ "notes": "Trasa: km do najblizszego punktu wg drogi od Twojej pozycji"
 }

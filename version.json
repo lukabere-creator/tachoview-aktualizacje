@@ -1,7 +1,7 @@
 {
- "versionCode": 84,
- "version": "0.84",
- "file": "TachoView-0.84.apk",
- "sha256": "14e87c20b8ec0b08d1bee007d0d0e6fcd0306f8e35b45d686afd99587f6bc5b3",
- "notes": "Zakładka Plan: dokładne odliczanie do przerwy, do końca przerwy i jazdy po przerwie, kolory jak w zakładce Jazda"
+ "versionCode": 85,
+ "version": "0.85",
+ "file": "TachoView-0.85.apk",
+ "sha256": "9adde57a181eba8aec128b832d5941237087918e60f856571aa3cd2d1dee1c02",
+ "notes": "Limity, rekompensata i tachograf w jednej zakładce; lepsze łączenie z tachografem po aktualizacji"
 }

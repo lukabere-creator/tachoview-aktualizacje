@@ -1,7 +1,7 @@
 {
- "versionCode": 99,
- "version": "0.99",
- "file": "TachoView-0.99.apk",
- "sha256": "703bcee391a0326cbaf7f9b08a9ed92514af1e2e9d6de24b04e8b3dfbb992d85",
- "notes": "Nowość: Czat firmowy dla kolegów (do 5 osób). Dyktowanie w czasie jazdy, szybkie przyciski z pozycją GPS. Ustawienia są teraz pod kołem zębatym."
+ "versionCode": 100,
+ "version": "1.00",
+ "file": "TachoView-1.00.apk",
+ "sha256": "6310f142a939ce9abd2b15638d66821558dc142e6fc569f49b9e80f0be0018df",
+ "notes": "Po zakończeniu dnia: przycisk „Wstaw nocleg tutaj (GPS)” na karcie Przerwa i Trasa."
 }

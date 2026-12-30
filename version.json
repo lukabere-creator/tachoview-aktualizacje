@@ -1,7 +1,7 @@
 {
- "versionCode": 106,
- "version": "1.06",
- "file": "TachoView-1.06.apk",
- "sha256": "5c4754c7037371b9f495cd93eaa8130676f30d0df6ba68966f4f6f036577bfbb",
- "notes": "Mapa: prostsze rysowanie (poprawka zamykania programu) i opis błędu po nieoczekiwanym zamknięciu. Dziennik: wyjazdy tworzą się same."
+ "versionCode": 107,
+ "version": "1.07",
+ "file": "TachoView-1.07.apk",
+ "sha256": "183ea558f4a3798d925801c7ed1c4bc67a1f138b7beddaf8f5e30ee608022a74",
+ "notes": "Checklist UK: wybór etapów w trasie, kontrole na postojach i PDF na formularzu Border Force."
 }

@@ -1,7 +1,7 @@
 {
- "versionCode": 102,
- "version": "1.02",
- "file": "TachoView-1.02.apk",
- "sha256": "0855955749b55e642ec8c268e710087ada587aafd08f34621c12899fbf16cfee",
- "notes": "Pobieranie całej karty kierowcy do pliku .ddd (koło zębate → Tachograf)."
+ "versionCode": 103,
+ "version": "1.03",
+ "file": "TachoView-1.03.apk",
+ "sha256": "27d352772f07fb11c3319d7872d488f23c0039bba9c11914095f3c54a0cddcf7",
+ "notes": "Nowość: zakładka Mapa - koledzy z grupy, którzy włączyli udostępnianie pozycji."
 }

@@ -1,7 +1,7 @@
 {
- "versionCode": 85,
- "version": "0.85",
- "file": "TachoView-0.85.apk",
- "sha256": "9adde57a181eba8aec128b832d5941237087918e60f856571aa3cd2d1dee1c02",
- "notes": "Limity, rekompensata i tachograf w jednej zakładce; lepsze łączenie z tachografem po aktualizacji"
+ "versionCode": 86,
+ "version": "0.86",
+ "file": "TachoView-0.86.apk",
+ "sha256": "7760324dc45a84a4fe2c0fe99e12a9e85e4a1d3a2d6d3c762fa3b5d86317c618",
+ "notes": "Dziennik: podgląd zestawienia diet z wyborem dat, druk / PDF, historia wyjazdów"
 }

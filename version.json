@@ -1,7 +1,7 @@
 {
- "versionCode": 80,
- "version": "0.80",
- "file": "TachoView-0.80.apk",
- "sha256": "4b3b89653cd5540912500f950d5307b0f975a866af96852fd4188f8888b08563",
- "notes": "CMR: przyciski Drukuj i Wyczyść dane"
+ "versionCode": 81,
+ "version": "0.81",
+ "file": "TachoView-0.81.apk",
+ "sha256": "ced4347c010cc7507d01cd9ca3557ed27520bd201a96bde22d839509d77bf726",
+ "notes": "Komunikaty głosowe, dziennik wyjazdu i diety (Excel), strefy ekologiczne, czas na ekranie blokady"
 }

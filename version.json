@@ -1,7 +1,7 @@
 {
- "versionCode": 100,
- "version": "1.00",
- "file": "TachoView-1.00.apk",
- "sha256": "6310f142a939ce9abd2b15638d66821558dc142e6fc569f49b9e80f0be0018df",
- "notes": "Po zakończeniu dnia: przycisk „Wstaw nocleg tutaj (GPS)” na karcie Przerwa i Trasa."
+ "versionCode": 101,
+ "version": "1.01",
+ "file": "TachoView-1.01.apk",
+ "sha256": "bc525a42be01b63aa98f42e13c9e7963b6e60accc96b3708e08ea6ce002f7f25",
+ "notes": "Czat: imię z karty kierowcy i numer rejestracyjny wstawiają się same."
 }

@@ -1,7 +1,7 @@
 {
- "versionCode": 117,
- "version": "1.17p",
- "file": "TachoView-1.17p.apk",
- "sha256": "c69d9006082e8ff488caaeacc67124ae98e57be2fa114e0cf5eb0d4904151358",
- "notes": "Nowy ekran startowy"
+ "versionCode": 118,
+ "version": "1.18p",
+ "file": "TachoView-1.18p.apk",
+ "sha256": "5f9ec6a6768e47cc981546c1be4270eed54d1f29836063d15fb916113d4c2702",
+ "notes": "Przypomnienia w punktach trasy po zgaszeniu silnika"
 }

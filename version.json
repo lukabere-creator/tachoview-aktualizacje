@@ -1,7 +1,7 @@
 {
- "versionCode": 110,
- "version": "1.10",
- "file": "TachoView-1.10.apk",
- "sha256": "b23969af190c95af036e1bbf27e73652711cdea1807d34813197a788fe3248e9",
- "notes": "Mapa: przycisk zmiany widoku ciemny / jasny."
+ "versionCode": 111,
+ "version": "1.11",
+ "file": "TachoView-1.11.apk",
+ "sha256": "d54bcea6e9548cb9d4585e5af31f843524c1b066fa62d94de36f480ba53ebca8",
+ "notes": "Usunięta aktualizacja płytki przez Bluetooth (płytka aktualizuje się teraz sama przez Wi-Fi)"
 }

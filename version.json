@@ -1,7 +1,7 @@
 {
- "versionCode": 129,
- "version": "1.29p",
- "file": "TachoView-1.29p.apk",
- "sha256": "9793bf453a21069fe142a87d11e381fec2324945baf560c447667df71e584740",
- "notes": "Praca bez tachografu nie laczy sie juz sama"
+ "versionCode": 130,
+ "version": "1.30p",
+ "file": "TachoView-1.30p.apk",
+ "sha256": "356b7059800b706f659f2e3fd747fbcc2e5bc8a15a0cbf270185f3e4ffba6bb6",
+ "notes": "Terminy i przypomnienia w Biurze; ostrzeżenie o oszczędzaniu baterii"
 }

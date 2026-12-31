@@ -1,7 +1,7 @@
 {
- "versionCode": 120,
- "version": "1.20p",
- "file": "TachoView-1.20p.apk",
- "sha256": "dcfcce02be8beacfc3195c007d36ef786645ce0ed3d97b292235bc536231e2c9",
- "notes": "Nowa zakladka Statystyki: kilometry, tygodnie, okresy, wyjazdy i kraje"
+ "versionCode": 121,
+ "version": "1.21p",
+ "file": "TachoView-1.21p.apk",
+ "sha256": "8cbd45b39b63b3ed61638b90bf2409140bf530fe87ac1ef78983121971ee9386",
+ "notes": "Statystyki: czas jazdy i pracy dzien po dniu w pierscieniach, pominiety bledny wpis pracy"
 }

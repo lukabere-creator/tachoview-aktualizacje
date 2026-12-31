@@ -1,7 +1,7 @@
 {
- "versionCode": 116,
- "version": "1.16p",
- "file": "TachoView-1.16p.apk",
- "sha256": "99878e50334cb3101ebc3740c5b17d942c4e9aad544037324f455b4f4db1c980",
- "notes": "Kontrola ITD: wysylka zestawienia jako PDF albo Excel"
+ "versionCode": 117,
+ "version": "1.17p",
+ "file": "TachoView-1.17p.apk",
+ "sha256": "c69d9006082e8ff488caaeacc67124ae98e57be2fa114e0cf5eb0d4904151358",
+ "notes": "Nowy ekran startowy"
 }

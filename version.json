@@ -1,7 +1,7 @@
 {
- "versionCode": 114,
- "version": "1.14p",
- "file": "TachoView-1.14p.apk",
- "sha256": "6e13bfeb1b827b5a1316b27dcc16692db3a542d37bc3287cac05fe94f58dddbc",
- "notes": "Kontrola ITD: czas jazdy, przerwy i odpoczynki z pliku karty, eksport do PDF"
+ "versionCode": 115,
+ "version": "1.15p",
+ "file": "TachoView-1.15p.apk",
+ "sha256": "238a6f124d12551ab2f679f1137ddaf2d891ea2201e19aaf932bae68bafc2212",
+ "notes": "Kontrola ITD: podglad zestawienia z kolorami, opis na wydruk i podpowiedz w trasie"
 }

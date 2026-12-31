@@ -1,7 +1,7 @@
 {
- "versionCode": 124,
- "version": "1.24p",
- "file": "TachoView-1.24p.apk",
- "sha256": "ea56217d17e2785b07f707439423e12c7756cd55afd35ec009dc23e76a82dc4e",
- "notes": "Nowa zakladka Biuro: diety, statystyki, Kontrola ITD, CMR i karta kierowcy"
+ "versionCode": 125,
+ "version": "1.25p",
+ "file": "TachoView-1.25p.apk",
+ "sha256": "b454523cd2cc71ab38768316ffd424b4b01399e4a5fa26219f389dc2e0b834f2",
+ "notes": "Ustawienia - Bluetooth: przycisk TEST PROMU (tylko odczyt)"
 }

@@ -1,7 +1,7 @@
 {
- "versionCode": 123,
- "version": "1.23p",
- "file": "TachoView-1.23p.apk",
- "sha256": "0195bbf54ef0fae58d73d9e813bb48421d2d483c9a87eea2c9b352a73d64f176",
- "notes": "Naprawiony ekran startowy"
+ "versionCode": 124,
+ "version": "1.24p",
+ "file": "TachoView-1.24p.apk",
+ "sha256": "ea56217d17e2785b07f707439423e12c7756cd55afd35ec009dc23e76a82dc4e",
+ "notes": "Nowa zakladka Biuro: diety, statystyki, Kontrola ITD, CMR i karta kierowcy"
 }

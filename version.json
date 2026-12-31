@@ -1,7 +1,7 @@
 {
- "versionCode": 108,
- "version": "1.08",
- "file": "TachoView-1.08.apk",
- "sha256": "e2a8e3c6e67cd728b1b60f9b4575dcdd917270602bc72df1089ea4de4f74adf1",
- "notes": "Mapa: komunikat z przyczyną, gdy kafelki się nie pobierają."
+ "versionCode": 109,
+ "version": "1.09",
+ "file": "TachoView-1.09.apk",
+ "sha256": "235b1791beb199b3e2d4108da3b3c07cdd7418161150cfb6281fcd2bc69d7c7c",
+ "notes": "Mapa: poprawione pobieranie kafelków."
 }

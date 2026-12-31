@@ -1,7 +1,7 @@
 {
- "versionCode": 119,
- "version": "1.19p",
- "file": "TachoView-1.19p.apk",
- "sha256": "1d38c0711b4d330da2b8e34618d1c8dbc6b60adb98710f597e5ca42f7de7304d",
- "notes": "Kopia zapasowa, przypomnienie o karcie, wpis reczny, lista pojazdow w Kontroli ITD"
+ "versionCode": 120,
+ "version": "1.20p",
+ "file": "TachoView-1.20p.apk",
+ "sha256": "dcfcce02be8beacfc3195c007d36ef786645ce0ed3d97b292235bc536231e2c9",
+ "notes": "Nowa zakladka Statystyki: kilometry, tygodnie, okresy, wyjazdy i kraje"
 }

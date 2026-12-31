@@ -1,7 +1,7 @@
 {
- "versionCode": 125,
- "version": "1.25p",
- "file": "TachoView-1.25p.apk",
- "sha256": "b454523cd2cc71ab38768316ffd424b4b01399e4a5fa26219f389dc2e0b834f2",
- "notes": "Ustawienia - Bluetooth: przycisk TEST PROMU (tylko odczyt)"
+ "versionCode": 126,
+ "version": "1.26p",
+ "file": "TachoView-1.26p.apk",
+ "sha256": "b51749c5e5812b900378795bc6b27b2886a08e2f94cfd8216adfeb77a10cfadb",
+ "notes": "Nowa zakladka Wyjazd (trasa, parking, mapa, CMR, checklista UK), prom na dole Tachografu"
 }

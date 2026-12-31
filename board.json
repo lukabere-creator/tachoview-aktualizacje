@@ -1,7 +1,7 @@
 {
- "version": "2.6",
- "file": "plytka-2.6.bin",
- "size": 1779952,
- "md5": "43c5cd8c449755425cdf7c7055ef5022",
- "notes": "TachoView Mini: nowy napis na ekranie startowym"
+ "version": "2.7m",
+ "file": "plytka-2.7m.bin",
+ "size": 1789680,
+ "md5": "0355cfae06f28796e5d896b46ce9c15c",
+ "notes": "Data w naglowku, zakladka Plan z odpoczynkiem tygodniowym, wygaszanie na postoju"
 }

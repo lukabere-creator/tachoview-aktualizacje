@@ -1,7 +1,7 @@
 {
- "versionCode": 107,
- "version": "1.07",
- "file": "TachoView-1.07.apk",
- "sha256": "183ea558f4a3798d925801c7ed1c4bc67a1f138b7beddaf8f5e30ee608022a74",
- "notes": "Checklist UK: wybór etapów w trasie, kontrole na postojach i PDF na formularzu Border Force."
+ "versionCode": 108,
+ "version": "1.08",
+ "file": "TachoView-1.08.apk",
+ "sha256": "e2a8e3c6e67cd728b1b60f9b4575dcdd917270602bc72df1089ea4de4f74adf1",
+ "notes": "Mapa: komunikat z przyczyną, gdy kafelki się nie pobierają."
 }

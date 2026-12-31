@@ -1,7 +1,7 @@
 {
- "version": "2.3",
- "file": "plytka-2.3.bin",
- "size": 1768464,
- "md5": "113ec654fb1cd448f43efa220189b1fd",
- "notes": "Wersja testowa pobierania z internetu"
+ "version": "2.5",
+ "file": "plytka-2.5.bin",
+ "size": 1770672,
+ "md5": "1d3ba9912408d82d295a163db3c6df67",
+ "notes": "Pobieranie programu przed wlaczeniem ekranu"
 }

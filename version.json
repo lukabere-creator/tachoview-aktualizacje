@@ -1,7 +1,7 @@
 {
- "versionCode": 128,
- "version": "1.28p",
- "file": "TachoView-1.28p.apk",
- "sha256": "7c8908b99d30071ac72b13423e84a11617c8069306279a96b199c6aaa816c53f",
- "notes": "Ekran startowy: trzy przyciski, praca bez tachografu"
+ "versionCode": 129,
+ "version": "1.29p",
+ "file": "TachoView-1.29p.apk",
+ "sha256": "9793bf453a21069fe142a87d11e381fec2324945baf560c447667df71e584740",
+ "notes": "Praca bez tachografu nie laczy sie juz sama"
 }

@@ -1,7 +1,7 @@
 {
- "versionCode": 118,
- "version": "1.18p",
- "file": "TachoView-1.18p.apk",
- "sha256": "5f9ec6a6768e47cc981546c1be4270eed54d1f29836063d15fb916113d4c2702",
- "notes": "Przypomnienia w punktach trasy po zgaszeniu silnika"
+ "versionCode": 119,
+ "version": "1.19p",
+ "file": "TachoView-1.19p.apk",
+ "sha256": "1d38c0711b4d330da2b8e34618d1c8dbc6b60adb98710f597e5ca42f7de7304d",
+ "notes": "Kopia zapasowa, przypomnienie o karcie, wpis reczny, lista pojazdow w Kontroli ITD"
 }

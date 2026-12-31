@@ -1,7 +1,7 @@
 {
- "versionCode": 122,
- "version": "1.22p",
- "file": "TachoView-1.22p.apk",
- "sha256": "1359c609328e5d8df8caa2a6bc921124ab3faea514897b8da3859556070e93bd",
- "notes": "Pytanie o odpoczynek tygodniowy zamiast przypomnienia na przerwie, baza / dom"
+ "versionCode": 123,
+ "version": "1.23p",
+ "file": "TachoView-1.23p.apk",
+ "sha256": "0195bbf54ef0fae58d73d9e813bb48421d2d483c9a87eea2c9b352a73d64f176",
+ "notes": "Naprawiony ekran startowy"
 }

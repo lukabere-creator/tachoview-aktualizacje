@@ -1,7 +1,7 @@
 {
- "versionCode": 111,
- "version": "1.11",
- "file": "TachoView-1.11.apk",
- "sha256": "d54bcea6e9548cb9d4585e5af31f843524c1b066fa62d94de36f480ba53ebca8",
- "notes": "Usunięta aktualizacja płytki przez Bluetooth (płytka aktualizuje się teraz sama przez Wi-Fi)"
+ "versionCode": 112,
+ "version": "1.12p",
+ "file": "TachoView-1.12p.apk",
+ "sha256": "48f131135ca980da9dabc2a6133577aaec720b4dab7446ae5caf723008e27aac",
+ "notes": "TachoView Pro: nowy ekran startowy"
 }

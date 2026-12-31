@@ -1,7 +1,7 @@
 {
- "versionCode": 109,
- "version": "1.09",
- "file": "TachoView-1.09.apk",
- "sha256": "235b1791beb199b3e2d4108da3b3c07cdd7418161150cfb6281fcd2bc69d7c7c",
- "notes": "Mapa: poprawione pobieranie kafelków."
+ "versionCode": 110,
+ "version": "1.10",
+ "file": "TachoView-1.10.apk",
+ "sha256": "b23969af190c95af036e1bbf27e73652711cdea1807d34813197a788fe3248e9",
+ "notes": "Mapa: przycisk zmiany widoku ciemny / jasny."
 }

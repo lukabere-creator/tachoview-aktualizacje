@@ -1,7 +1,7 @@
 {
- "versionCode": 112,
- "version": "1.12p",
- "file": "TachoView-1.12p.apk",
- "sha256": "48f131135ca980da9dabc2a6133577aaec720b4dab7446ae5caf723008e27aac",
- "notes": "TachoView Pro: nowy ekran startowy"
+ "versionCode": 113,
+ "version": "1.13p",
+ "file": "TachoView-1.13p.apk",
+ "sha256": "68e778911650579cde95a4deffabf0d38b4b603da29cdace64f01c3095070b70",
+ "notes": "Powitanie na granicy w jezyku kraju i tablica z ograniczeniami dla busa"
 }

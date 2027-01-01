@@ -1,7 +1,7 @@
 {
- "versionCode": 130,
- "version": "1.30p",
- "file": "TachoView-1.30p.apk",
- "sha256": "356b7059800b706f659f2e3fd747fbcc2e5bc8a15a0cbf270185f3e4ffba6bb6",
- "notes": "Terminy i przypomnienia w Biurze; ostrzeżenie o oszczędzaniu baterii"
+ "versionCode": 131,
+ "version": "1.31p",
+ "file": "TachoView-1.31p.apk",
+ "sha256": "cd22c4369582b7170aeb00f031a91a73cff769cf788fa95148560588a8a4bd2e",
+ "notes": "Port z biletu jako punkt trasy; poprawione ostrzeżenie o numerze ciągnika"
 }

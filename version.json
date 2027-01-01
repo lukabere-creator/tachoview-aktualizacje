@@ -1,7 +1,7 @@
 {
- "versionCode": 168,
- "version": "1.68p",
- "file": "TachoView-1.68p.apk",
- "sha256": "465a0acf71db1d5ee78379f5a22259cbb7222d728cc4a73627fb4cdd7eb7f6f6",
- "notes": "Pierścień odpoczynku dobowego na ekranie blokady; pierścienie widoczne od razu po uruchomieniu"
+ "versionCode": 169,
+ "version": "1.69p",
+ "file": "TachoView-1.69p.apk",
+ "sha256": "f21b864dd69e987f003f90726587a841cb4d201e30a688cb78f5433be5c78ed1",
+ "notes": "Plan: cały dzień od rozpoczęcia do zakończenia z flagami, chrapanie i szept, PDF tankowań"
 }

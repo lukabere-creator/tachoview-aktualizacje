@@ -1,7 +1,7 @@
 {
- "versionCode": 150,
- "version": "1.50p",
- "file": "TachoView-1.50p.apk",
- "sha256": "1d59999a36a8f89b8b1caa3b46fc9930d5a95b9d1149afc67f929311b5d20048",
- "notes": "Skaner dokumentów: CMR i rachunki na WhatsApp (zakładka W trasie i Biuro)"
+ "versionCode": 151,
+ "version": "1.51p",
+ "file": "TachoView-1.51p.apk",
+ "sha256": "1f5a49a4f2a6ba8eb73b0390378248cfb9d6a52d82f69f1bc6a7285de018e73f",
+ "notes": "Skaner: najwyżej 10 dokumentów, wysłane kasują się 2 dni po trasie"
 }

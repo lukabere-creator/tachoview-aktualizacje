@@ -1,7 +1,7 @@
 {
- "versionCode": 151,
- "version": "1.51p",
- "file": "TachoView-1.51p.apk",
- "sha256": "1f5a49a4f2a6ba8eb73b0390378248cfb9d6a52d82f69f1bc6a7285de018e73f",
- "notes": "Skaner: najwyżej 10 dokumentów, wysłane kasują się 2 dni po trasie"
+ "versionCode": 152,
+ "version": "1.52p",
+ "file": "TachoView-1.52p.apk",
+ "sha256": "1401161b71748ae463f327e91b603e2601286c79bbb92ed91bcf27bbd423345b",
+ "notes": "Skaner: poprawka dołączania zdjęcia z aparatu, zdjęcie towaru także z galerii"
 }

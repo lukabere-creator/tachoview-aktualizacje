@@ -1,7 +1,7 @@
 {
- "versionCode": 156,
- "version": "1.56p",
- "file": "TachoView-1.56p.apk",
- "sha256": "c6104e6de0f187049bae59b4841d7054ca8b8f6cda610d860467f7ac9c77a881",
- "notes": "Zdjęcia kart paliwowych wbudowane w program"
+ "versionCode": 157,
+ "version": "1.57p",
+ "file": "TachoView-1.57p.apk",
+ "sha256": "4c8911f330b7849fb45ffbc57f892c292ea426e78e499858b745f5154c1559c8",
+ "notes": "Rozklad DFDS: przycisk Pokaz rozklad, program sam odczytuje rejsy"
 }

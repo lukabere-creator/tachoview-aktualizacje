@@ -1,7 +1,7 @@
 {
- "versionCode": 147,
- "version": "1.47p",
- "file": "TachoView-1.47p.apk",
- "sha256": "28826e579b805d48019a3ce8f2f8639abb6726c49e1af55eb3fdb89e975e8f57",
- "notes": "1.47p: wybrany rejs widoczny w zakładce Trasa, przyjazdy liczone od godziny promu."
+ "versionCode": 148,
+ "version": "1.48p",
+ "file": "TachoView-1.48p.apk",
+ "sha256": "d6f988958f4ffffdfaad421cfcc3aceff88f7c24f661c673095e8711f4d98811",
+ "notes": "Tankowanie krok po kroku: młotki, przycisk Wbiłem, karta z licznikiem. Zdjęcia kart na liście i we wpisie ręcznym, miejsce z GPS, statystyki paliwa."
 }

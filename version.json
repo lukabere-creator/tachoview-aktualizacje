@@ -1,7 +1,7 @@
 {
- "versionCode": 148,
- "version": "1.48p",
- "file": "TachoView-1.48p.apk",
- "sha256": "d6f988958f4ffffdfaad421cfcc3aceff88f7c24f661c673095e8711f4d98811",
- "notes": "Tankowanie krok po kroku: młotki, przycisk Wbiłem, karta z licznikiem. Zdjęcia kart na liście i we wpisie ręcznym, miejsce z GPS, statystyki paliwa."
+ "versionCode": 149,
+ "version": "1.49p",
+ "file": "TachoView-1.49p.apk",
+ "sha256": "920dece1b2fe711b956dc6baa55117832dec10b665e0c2418947f24331b9fba3",
+ "notes": "Zdjęcie karty w Trasie i przy następnym tankowaniu, dwie średnie spalania, godziny z biletu, przerwa na przeprawie, szersze szukanie parkingu, kontrola litrów."
 }

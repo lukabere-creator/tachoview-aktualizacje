@@ -1,7 +1,7 @@
 {
- "versionCode": 158,
- "version": "1.58p",
- "file": "TachoView-1.58p.apk",
- "sha256": "d922bbd6a25c2e6b837cbd7f9d95ed6fcab31fe01a82693674e76fd291b20c1b",
- "notes": "Poprawka: rozklad DFDS nie wisi juz na Pobieram"
+ "versionCode": 159,
+ "version": "1.59p",
+ "file": "TachoView-1.59p.apk",
+ "sha256": "5e79fa81bbd30a595dda847db86a83359fa909c04df27b118914a8aa187d4b47",
+ "notes": "Rozklad DFDS: poprawiony odczyt rejsow"
 }

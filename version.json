@@ -1,7 +1,7 @@
 {
- "versionCode": 173,
- "version": "1.73p",
- "file": "TachoView-1.73p.apk",
- "sha256": "69e0020ac3b2023da87a1a31d4073ad7a60687ff019ab6ce2bb380e9d46dea52",
- "notes": "Poprawka: na ekranie Wjazd CargoCity klawiatura już się nie zamyka. Kod QR po wysłaniu zgłoszenia zapisuje się w telefonie."
+ "versionCode": 174,
+ "version": "1.74p",
+ "file": "TachoView-1.74p.apk",
+ "sha256": "c38275f532b475298a854c8095a39060af05ecf28cc7e5a1d10c9aae6828e57b",
+ "notes": "Wjazd CargoCity: strona Fraport otwiera się na wierzchu i widać, co program robi albo na czym stanął."
 }

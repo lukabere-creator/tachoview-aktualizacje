@@ -1,7 +1,7 @@
 {
- "versionCode": 144,
- "version": "1.44p",
- "file": "TachoView-1.44p.apk",
- "sha256": "b436f1dd3c1e388ca70ceaf5ada33ffe1750683b22093992480ea1fa5e753326",
- "notes": "1.44p: ekran Auto - poprawiony AdBlue i filtr DPF (Iveco Daily)."
+ "versionCode": 145,
+ "version": "1.45p",
+ "file": "TachoView-1.45p.apk",
+ "sha256": "c6bd8d0fff14caefbc74f6098303c3d93c077155c68ade4a0fe6f5f4502f295e",
+ "notes": "1.45p: ekran Auto - większe napisy, mniejsze przyciski obok siebie."
 }

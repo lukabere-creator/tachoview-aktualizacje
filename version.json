@@ -1,7 +1,7 @@
 {
- "versionCode": 169,
- "version": "1.69p",
- "file": "TachoView-1.69p.apk",
- "sha256": "f21b864dd69e987f003f90726587a841cb4d201e30a688cb78f5433be5c78ed1",
- "notes": "Plan: cały dzień od rozpoczęcia do zakończenia z flagami, chrapanie i szept, PDF tankowań"
+ "versionCode": 170,
+ "version": "1.70p",
+ "file": "TachoView-1.70p.apk",
+ "sha256": "8663fc51f37692165aeadac46688036a49e866e62d13ff7667cd72d264a12225",
+ "notes": "Spiacy kierowca: scena gra raz i zostaje, dwa chrapniecia"
 }

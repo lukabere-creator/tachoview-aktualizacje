@@ -1,7 +1,7 @@
 {
- "versionCode": 167,
- "version": "1.67p",
- "file": "TachoView-1.67p.apk",
- "sha256": "b0c6a6cffd3f0abe8b30119008b4c05026a984aa16000170baa6ee0bfc3abd1c",
- "notes": "Kontrola UK w tle; przy kontroli IBF w trasie i prowadzenie po Zrozumiałem, przypomnienie 10 km przed; status 10 min przed dopłynięciem"
+ "versionCode": 168,
+ "version": "1.68p",
+ "file": "TachoView-1.68p.apk",
+ "sha256": "465a0acf71db1d5ee78379f5a22259cbb7222d728cc4a73627fb4cdd7eb7f6f6",
+ "notes": "Pierścień odpoczynku dobowego na ekranie blokady; pierścienie widoczne od razu po uruchomieniu"
 }

@@ -1,7 +1,7 @@
 {
- "versionCode": 153,
- "version": "1.53p",
- "file": "TachoView-1.53p.apk",
- "sha256": "a8f89aefb4279223af242a99d625fc81517844837a296f7e9f2ba9e19162ab15",
- "notes": "Na załadunku i rozładunku: młotki, potem skan CMR. Pole Uwagi, „Załadowane”"
+ "versionCode": 154,
+ "version": "1.54p",
+ "file": "TachoView-1.54p.apk",
+ "sha256": "60019eab4cc4597c79cf7da818e288cd10cc1ea89e8f0019859845a23dd615c1",
+ "notes": "Wersja próbna: wybór nawigacji iGO w Ustawieniach"
 }

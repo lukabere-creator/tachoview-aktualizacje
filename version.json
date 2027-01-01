@@ -1,7 +1,7 @@
 {
- "versionCode": 170,
- "version": "1.70p",
- "file": "TachoView-1.70p.apk",
- "sha256": "8663fc51f37692165aeadac46688036a49e866e62d13ff7667cd72d264a12225",
- "notes": "Spiacy kierowca: scena gra raz i zostaje, dwa chrapniecia"
+ "versionCode": 171,
+ "version": "1.71p",
+ "file": "TachoView-1.71p.apk",
+ "sha256": "32f146d99ce8d37d1623be5691361d2be6321b662950951204152f786ba34f7d",
+ "notes": "Automatyczny wjazd na CargoCity Süd we Frankfurcie (Biuro, wpisz e-mail i zaakceptuj regulamin). Podgląd kartki przed drukiem. Przyciski Wróć. Tygodniówki pn–nd. Jeden przycisk eksportu. Poprawki: fałszywy prom w Trasie, krótkie jazdy w porcie, średnie dzienne."
 }

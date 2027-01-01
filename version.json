@@ -1,7 +1,7 @@
 {
- "versionCode": 166,
- "version": "1.66p",
- "file": "TachoView-1.66p.apk",
- "sha256": "ff7498f696fbb1fba3e12d73e75772adab4f5faa1ce83cbcda6564aa8628bc1e",
- "notes": "Poprawka: parking w Dover nie dolicza już promu przy następnym punkcie"
+ "versionCode": 167,
+ "version": "1.67p",
+ "file": "TachoView-1.67p.apk",
+ "sha256": "b0c6a6cffd3f0abe8b30119008b4c05026a984aa16000170baa6ee0bfc3abd1c",
+ "notes": "Kontrola UK w tle; przy kontroli IBF w trasie i prowadzenie po Zrozumiałem, przypomnienie 10 km przed; status 10 min przed dopłynięciem"
 }

@@ -1,7 +1,7 @@
 {
- "versionCode": 152,
- "version": "1.52p",
- "file": "TachoView-1.52p.apk",
- "sha256": "1401161b71748ae463f327e91b603e2601286c79bbb92ed91bcf27bbd423345b",
- "notes": "Skaner: poprawka dołączania zdjęcia z aparatu, zdjęcie towaru także z galerii"
+ "versionCode": 153,
+ "version": "1.53p",
+ "file": "TachoView-1.53p.apk",
+ "sha256": "a8f89aefb4279223af242a99d625fc81517844837a296f7e9f2ba9e19162ab15",
+ "notes": "Na załadunku i rozładunku: młotki, potem skan CMR. Pole Uwagi, „Załadowane”"
 }

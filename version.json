@@ -1,7 +1,7 @@
 {
- "versionCode": 145,
- "version": "1.45p",
- "file": "TachoView-1.45p.apk",
- "sha256": "c6bd8d0fff14caefbc74f6098303c3d93c077155c68ade4a0fe6f5f4502f295e",
- "notes": "1.45p: ekran Auto - większe napisy, mniejsze przyciski obok siebie."
+ "versionCode": 146,
+ "version": "1.46p",
+ "file": "TachoView-1.46p.apk",
+ "sha256": "cb86d320803510ce9a1318263e9e89caba2067ffc50e925b92b94c2c7a284a85",
+ "notes": "1.46p: Moja przeprawa w zakładce W trasie - rejs, godziny w portach, dojazd, odprawa."
 }

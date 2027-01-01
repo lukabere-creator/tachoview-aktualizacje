@@ -1,7 +1,7 @@
 {
- "versionCode": 141,
- "version": "1.41p",
- "file": "TachoView-1.41p.apk",
- "sha256": "7a8553c6e46833cd0b111b4ebe6cb33ffffb9fe367f040ac38074ad4fffbf3c3",
- "notes": "Nowy bilet na ten sam przejazd zastępuje stary"
+ "versionCode": 143,
+ "version": "1.43p",
+ "file": "TachoView-1.43p.apk",
+ "sha256": "a20e8ba31745a2895691044318dabb1132ebd9b5c1a2111530a87c9ed7759441",
+ "notes": "1.43p: ekran Auto (test) w zakładce W trasie - paliwo i zasięg, AdBlue, DPF, usterki, akumulator z adaptera OBD. Tylko odczyt."
 }

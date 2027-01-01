@@ -1,7 +1,7 @@
 {
- "versionCode": 138,
- "version": "1.38p",
- "file": "TachoView-1.38p.apk",
- "sha256": "6243a988b11758232d16a19eb8bef9abe03a037dac877c460122167282b19816",
- "notes": "Tankowanie AdBlue i zużycie na 1000 km"
+ "versionCode": 139,
+ "version": "1.39p",
+ "file": "TachoView-1.39p.apk",
+ "sha256": "404031f391a3cf1b33f72c66b8fb0451628f8bd59a952bae86d7c333beb5696c",
+ "notes": "Plany i noclegi z dwóch czatów WhatsAppa"
 }

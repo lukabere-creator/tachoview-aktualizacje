@@ -1,7 +1,7 @@
 {
- "versionCode": 146,
- "version": "1.46p",
- "file": "TachoView-1.46p.apk",
- "sha256": "cb86d320803510ce9a1318263e9e89caba2067ffc50e925b92b94c2c7a284a85",
- "notes": "1.46p: Moja przeprawa w zakładce W trasie - rejs, godziny w portach, dojazd, odprawa."
+ "versionCode": 147,
+ "version": "1.47p",
+ "file": "TachoView-1.47p.apk",
+ "sha256": "28826e579b805d48019a3ce8f2f8639abb6726c49e1af55eb3fdb89e975e8f57",
+ "notes": "1.47p: wybrany rejs widoczny w zakładce Trasa, przyjazdy liczone od godziny promu."
 }

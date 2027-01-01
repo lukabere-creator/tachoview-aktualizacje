@@ -1,7 +1,7 @@
 {
- "versionCode": 162,
- "version": "1.62p",
- "file": "TachoView-1.62p.apk",
- "sha256": "b52985a39a030dcc09b0e22db555f3177216620b8c15e818eedf8ceec6963e94",
- "notes": "Plan pokazuje trwajacy odpoczynek dobowy"
+ "versionCode": 163,
+ "version": "1.63p",
+ "file": "TachoView-1.63p.apk",
+ "sha256": "a4bb43368bf2fb1f2c78f0f4522f1e3e2e45e7743627eed91c453c9450860774",
+ "notes": "Opcja Śpiący kierowca na nocleg; cisza o przerwach na odpoczynku dobowym; karta Jazda bez czasów jazdy na noclegu; bilet znika po przeprawie; prom nie doliczany w UK"
 }

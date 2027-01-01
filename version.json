@@ -1,7 +1,7 @@
 {
- "versionCode": 149,
- "version": "1.49p",
- "file": "TachoView-1.49p.apk",
- "sha256": "920dece1b2fe711b956dc6baa55117832dec10b665e0c2418947f24331b9fba3",
- "notes": "Zdjęcie karty w Trasie i przy następnym tankowaniu, dwie średnie spalania, godziny z biletu, przerwa na przeprawie, szersze szukanie parkingu, kontrola litrów."
+ "versionCode": 150,
+ "version": "1.50p",
+ "file": "TachoView-1.50p.apk",
+ "sha256": "1d59999a36a8f89b8b1caa3b46fc9930d5a95b9d1149afc67f929311b5d20048",
+ "notes": "Skaner dokumentów: CMR i rachunki na WhatsApp (zakładka W trasie i Biuro)"
 }

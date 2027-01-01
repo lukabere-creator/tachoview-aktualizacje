@@ -1,7 +1,7 @@
 {
- "versionCode": 137,
- "version": "1.37p",
- "file": "TachoView-1.37p.apk",
- "sha256": "f22a27ebcb7ddd4029acbd7a878e638dc388a6b3de937f03f8a250f39054400a",
- "notes": "Tankowania w Biurze; zaliczone punkty trasy zwinięte"
+ "versionCode": 138,
+ "version": "1.38p",
+ "file": "TachoView-1.38p.apk",
+ "sha256": "6243a988b11758232d16a19eb8bef9abe03a037dac877c460122167282b19816",
+ "notes": "Tankowanie AdBlue i zużycie na 1000 km"
 }

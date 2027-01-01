@@ -1,7 +1,7 @@
 {
- "versionCode": 140,
- "version": "1.40p",
- "file": "TachoView-1.40p.apk",
- "sha256": "c1fad49d971b285b113012a679b8052825c0f0d3031ad8029a8cc5cd4fd952a5",
- "notes": "Przycisk: wklej wiadomość z biletem"
+ "versionCode": 141,
+ "version": "1.41p",
+ "file": "TachoView-1.41p.apk",
+ "sha256": "7a8553c6e46833cd0b111b4ebe6cb33ffffb9fe367f040ac38074ad4fffbf3c3",
+ "notes": "Nowy bilet na ten sam przejazd zastępuje stary"
 }

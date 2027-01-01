@@ -1,7 +1,7 @@
 {
- "versionCode": 133,
- "version": "1.33p",
- "file": "TachoView-1.33p.apk",
- "sha256": "c0e625a21ffe837a754c48595cfc671471429222b67deb5a1f9b0d56acb75858",
- "notes": "Wersja testowa: odczyt czasu dojazdu z Map Google (Ustawienia)"
+ "versionCode": 134,
+ "version": "1.34p",
+ "file": "TachoView-1.34p.apk",
+ "sha256": "d67dfcde8953f215303b76ba9086905595107da93cfc3c3a089dc05690f20881",
+ "notes": "Godzina przyjazdu z nawigacji Map Google w kapsule"
 }

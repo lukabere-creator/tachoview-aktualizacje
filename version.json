@@ -1,7 +1,7 @@
 {
- "versionCode": 131,
- "version": "1.31p",
- "file": "TachoView-1.31p.apk",
- "sha256": "cd22c4369582b7170aeb00f031a91a73cff769cf788fa95148560588a8a4bd2e",
- "notes": "Port z biletu jako punkt trasy; poprawione ostrzeżenie o numerze ciągnika"
+ "versionCode": 132,
+ "version": "1.32p",
+ "file": "TachoView-1.32p.apk",
+ "sha256": "1ba3846b0e7d42300128d72908ea254126b1c2f60c252da69e3a629bedbe45aa",
+ "notes": "Kapsuła na ekranie Jazda: najbliższy punkt trasy i czy zdążysz; fotoradar wyżej"
 }

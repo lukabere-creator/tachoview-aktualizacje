@@ -1,7 +1,7 @@
 {
- "versionCode": 159,
- "version": "1.59p",
- "file": "TachoView-1.59p.apk",
- "sha256": "5e79fa81bbd30a595dda847db86a83359fa909c04df27b118914a8aa187d4b47",
- "notes": "Rozklad DFDS: poprawiony odczyt rejsow"
+ "versionCode": 160,
+ "version": "1.60p",
+ "file": "TachoView-1.60p.apk",
+ "sha256": "372b2c8ccedd28b3bdedfec956b2c1d902ea2508ad7fc256e66a0effcfec287d",
+ "notes": "Os dnia w Planie, pierscienie na ekranie blokady, ekran spoczynkowy, tryb wyjazdu, zuzycie, Wyjdz"
 }

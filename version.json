@@ -1,7 +1,7 @@
 {
- "versionCode": 165,
- "version": "1.65p",
- "file": "TachoView-1.65p.apk",
- "sha256": "d5e59d053b251bbdf141cb98a299dae89a57ba54c4385ae4027e27add74e2fbb",
- "notes": "Kontrola UK otwiera się w programie: Rozpocznij, numer GMR i wynik same; przypomnienie UK 10 min przed dopłynięciem"
+ "versionCode": 166,
+ "version": "1.66p",
+ "file": "TachoView-1.66p.apk",
+ "sha256": "ff7498f696fbb1fba3e12d73e75772adab4f5faa1ce83cbcda6564aa8628bc1e",
+ "notes": "Poprawka: parking w Dover nie dolicza już promu przy następnym punkcie"
 }

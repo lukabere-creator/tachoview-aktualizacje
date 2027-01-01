@@ -1,7 +1,7 @@
 {
- "versionCode": 171,
- "version": "1.71p",
- "file": "TachoView-1.71p.apk",
- "sha256": "32f146d99ce8d37d1623be5691361d2be6321b662950951204152f786ba34f7d",
- "notes": "Automatyczny wjazd na CargoCity Süd we Frankfurcie (Biuro, wpisz e-mail i zaakceptuj regulamin). Podgląd kartki przed drukiem. Przyciski Wróć. Tygodniówki pn–nd. Jeden przycisk eksportu. Poprawki: fałszywy prom w Trasie, krótkie jazdy w porcie, średnie dzienne."
+ "versionCode": 172,
+ "version": "1.72p",
+ "file": "TachoView-1.72p.apk",
+ "sha256": "9999cf3eade5a8480f2889dfaca636215b26184fe5e4a21fad7164c8154dd451",
+ "notes": "Nowa strona Odprawa (W trasie): kody GMR i ELO w jednym miejscu. ELO czytane z PDF od dyspozytora (raz wskaż folder dokumentów WhatsApp i włącz w WhatsApp pobieranie dokumentów). Poprawka: program nie blokuje się po uruchomieniu, zdjęcia przegląda tylko po powiadomieniu i przed rejsem."
 }

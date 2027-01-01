@@ -1,7 +1,7 @@
 {
- "versionCode": 132,
- "version": "1.32p",
- "file": "TachoView-1.32p.apk",
- "sha256": "1ba3846b0e7d42300128d72908ea254126b1c2f60c252da69e3a629bedbe45aa",
- "notes": "Kapsuła na ekranie Jazda: najbliższy punkt trasy i czy zdążysz; fotoradar wyżej"
+ "versionCode": 133,
+ "version": "1.33p",
+ "file": "TachoView-1.33p.apk",
+ "sha256": "c0e625a21ffe837a754c48595cfc671471429222b67deb5a1f9b0d56acb75858",
+ "notes": "Wersja testowa: odczyt czasu dojazdu z Map Google (Ustawienia)"
 }

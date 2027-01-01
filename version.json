@@ -1,7 +1,7 @@
 {
- "versionCode": 163,
- "version": "1.63p",
- "file": "TachoView-1.63p.apk",
- "sha256": "a4bb43368bf2fb1f2c78f0f4522f1e3e2e45e7743627eed91c453c9450860774",
- "notes": "Opcja Śpiący kierowca na nocleg; cisza o przerwach na odpoczynku dobowym; karta Jazda bez czasów jazdy na noclegu; bilet znika po przeprawie; prom nie doliczany w UK"
+ "versionCode": 164,
+ "version": "1.64p",
+ "file": "TachoView-1.64p.apk",
+ "sha256": "d228efd632b3ae2d026887007d86bc2bc6541daf07427ae804a5a923420f3632",
+ "notes": "Status przeprawy: numer GMR z WhatsAppa i zdjęć, kod do odprawy, przypomnienie 15 min przed dopłynięciem (głos do wyłączenia)"
 }

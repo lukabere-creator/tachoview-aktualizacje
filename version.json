@@ -1,7 +1,7 @@
 {
- "versionCode": 172,
- "version": "1.72p",
- "file": "TachoView-1.72p.apk",
- "sha256": "9999cf3eade5a8480f2889dfaca636215b26184fe5e4a21fad7164c8154dd451",
- "notes": "Nowa strona Odprawa (W trasie): kody GMR i ELO w jednym miejscu. ELO czytane z PDF od dyspozytora (raz wskaż folder dokumentów WhatsApp i włącz w WhatsApp pobieranie dokumentów). Poprawka: program nie blokuje się po uruchomieniu, zdjęcia przegląda tylko po powiadomieniu i przed rejsem."
+ "versionCode": 173,
+ "version": "1.73p",
+ "file": "TachoView-1.73p.apk",
+ "sha256": "69e0020ac3b2023da87a1a31d4073ad7a60687ff019ab6ce2bb380e9d46dea52",
+ "notes": "Poprawka: na ekranie Wjazd CargoCity klawiatura już się nie zamyka. Kod QR po wysłaniu zgłoszenia zapisuje się w telefonie."
 }

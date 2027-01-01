@@ -1,7 +1,7 @@
 {
- "versionCode": 139,
- "version": "1.39p",
- "file": "TachoView-1.39p.apk",
- "sha256": "404031f391a3cf1b33f72c66b8fb0451628f8bd59a952bae86d7c333beb5696c",
- "notes": "Plany i noclegi z dwóch czatów WhatsAppa"
+ "versionCode": 140,
+ "version": "1.40p",
+ "file": "TachoView-1.40p.apk",
+ "sha256": "c1fad49d971b285b113012a679b8052825c0f0d3031ad8029a8cc5cd4fd952a5",
+ "notes": "Przycisk: wklej wiadomość z biletem"
 }

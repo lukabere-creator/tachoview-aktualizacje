@@ -1,7 +1,7 @@
 {
- "versionCode": 154,
- "version": "1.54p",
- "file": "TachoView-1.54p.apk",
- "sha256": "60019eab4cc4597c79cf7da818e288cd10cc1ea89e8f0019859845a23dd615c1",
- "notes": "Wersja próbna: wybór nawigacji iGO w Ustawieniach"
+ "versionCode": 155,
+ "version": "1.55p",
+ "file": "TachoView-1.55p.apk",
+ "sha256": "7b57b2a6db5d96cd20ebfe1251e0a9750bece408b203cfd723f81cc443d8e62d",
+ "notes": "Ustawienia w grupach, pytanie o aktualizację, ETA i paszport w Terminach"
 }

@@ -1,7 +1,7 @@
 {
- "versionCode": 155,
- "version": "1.55p",
- "file": "TachoView-1.55p.apk",
- "sha256": "7b57b2a6db5d96cd20ebfe1251e0a9750bece408b203cfd723f81cc443d8e62d",
- "notes": "Ustawienia w grupach, pytanie o aktualizację, ETA i paszport w Terminach"
+ "versionCode": 156,
+ "version": "1.56p",
+ "file": "TachoView-1.56p.apk",
+ "sha256": "c6104e6de0f187049bae59b4841d7054ca8b8f6cda610d860467f7ac9c77a881",
+ "notes": "Zdjęcia kart paliwowych wbudowane w program"
 }

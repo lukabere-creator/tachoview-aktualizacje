@@ -1,7 +1,7 @@
 {
- "versionCode": 164,
- "version": "1.64p",
- "file": "TachoView-1.64p.apk",
- "sha256": "d228efd632b3ae2d026887007d86bc2bc6541daf07427ae804a5a923420f3632",
- "notes": "Status przeprawy: numer GMR z WhatsAppa i zdjęć, kod do odprawy, przypomnienie 15 min przed dopłynięciem (głos do wyłączenia)"
+ "versionCode": 165,
+ "version": "1.65p",
+ "file": "TachoView-1.65p.apk",
+ "sha256": "d5e59d053b251bbdf141cb98a299dae89a57ba54c4385ae4027e27add74e2fbb",
+ "notes": "Kontrola UK otwiera się w programie: Rozpocznij, numer GMR i wynik same; przypomnienie UK 10 min przed dopłynięciem"
 }

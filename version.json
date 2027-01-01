@@ -1,7 +1,7 @@
 {
- "versionCode": 134,
- "version": "1.34p",
- "file": "TachoView-1.34p.apk",
- "sha256": "d67dfcde8953f215303b76ba9086905595107da93cfc3c3a089dc05690f20881",
- "notes": "Godzina przyjazdu z nawigacji Map Google w kapsule"
+ "versionCode": 135,
+ "version": "1.35p",
+ "file": "TachoView-1.35p.apk",
+ "sha256": "46b2eb19bcdbcf52493449c80f0fc8ecf2299639bc1321ade61dfb308bed93f2",
+ "notes": "Trasa też liczy najbliższy punkt według Map Google"
 }

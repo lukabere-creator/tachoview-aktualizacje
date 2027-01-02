@@ -1,7 +1,7 @@
 {
- "versionCode": 202,
- "version": "2.02p",
- "file": "TachoView-2.02p.apk",
- "sha256": "c66d294f8424dde6f62e61640ee11da2c86e5a2393a4f0bbb2b9b515c8b46ba8",
- "notes": "IBF: miejsca od F do J, GPS zostaje włączony w drodze do IBF, większy zasięg placu i podpowiedź młotków."
+ "versionCode": 203,
+ "version": "2.03p",
+ "file": "TachoView-2.03p.apk",
+ "sha256": "642deee2ea515d4fd7bb5853c5424b4a9f6eb58791151e1d1fb61fce95c0e968",
+ "notes": "Nowy ekran startowy z przyciskiem No to jedziemy: sam sprawdza tachograf, a bez niego przechodzi do pracy bez tachografu."
 }

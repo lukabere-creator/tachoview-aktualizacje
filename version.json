@@ -1,7 +1,7 @@
 {
- "versionCode": 201,
- "version": "2.01p",
- "file": "TachoView-2.01p.apk",
- "sha256": "6665017ea7aaba9e76ab020bed3f0ce4bb39c2bf479a93374539a4488c472259",
- "notes": "Nowy wygląd: ciężarówka z ekranu startowego i nowy radiowóz. Kanapka na przerwie i leżak na wolne. Łóżko tylko przy odpoczynku dobowym. Głos przypomnień IBF. Poprawki: długie nazwisko, szukanie voucherów, wykrywanie silnika, nazwa Sprytny Busiarz."
+ "versionCode": 202,
+ "version": "2.02p",
+ "file": "TachoView-2.02p.apk",
+ "sha256": "c66d294f8424dde6f62e61640ee11da2c86e5a2393a4f0bbb2b9b515c8b46ba8",
+ "notes": "IBF: miejsca od F do J, GPS zostaje włączony w drodze do IBF, większy zasięg placu i podpowiedź młotków."
 }

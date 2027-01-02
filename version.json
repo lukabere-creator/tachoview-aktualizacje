@@ -1,7 +1,7 @@
 {
- "versionCode": 200,
- "version": "2.0p",
- "file": "TachoView-2.0p.apk",
- "sha256": "abbd02487ee3eff7d927626cce16c828d6d570d66073ea8fe451928e8d6d1e98",
- "notes": "Nowy wygląd 2.0 „Sprytny Busiarz” do testów. Włączysz go w Ustawieniach: Zmień wygląd na nową wersję. Stary wygląd zostaje."
+ "versionCode": 201,
+ "version": "2.01p",
+ "file": "TachoView-2.01p.apk",
+ "sha256": "6665017ea7aaba9e76ab020bed3f0ce4bb39c2bf479a93374539a4488c472259",
+ "notes": "Nowy wygląd: ciężarówka z ekranu startowego i nowy radiowóz. Kanapka na przerwie i leżak na wolne. Łóżko tylko przy odpoczynku dobowym. Głos przypomnień IBF. Poprawki: długie nazwisko, szukanie voucherów, wykrywanie silnika, nazwa Sprytny Busiarz."
 }

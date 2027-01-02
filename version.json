@@ -1,7 +1,7 @@
 {
- "versionCode": 208,
- "version": "2.08p",
- "file": "TachoView-2.08p.apk",
- "sha256": "5dd347ca5cd431b763f2624ce53309b29e9df08956ec4b468ae319375e2ec9bb",
- "notes": "Pogoda w pierścieniu na karcie Jazda (słońce, księżyc, chmury, deszcz z wycieraczkami, śnieg). Poprawka: bez fałszywego promu, gdy jesteś już w UK."
+ "versionCode": 209,
+ "version": "2.09p",
+ "file": "TachoView-2.09p.apk",
+ "sha256": "af98caad75724b6ed8cd22eaa6c3da74601abb99df19ac187a69037704a0e4e9",
+ "notes": "Nowy wygląd z Twojej grafiki: karta Jazda z pogodą i temperaturą, drewniane tabliczki, pozostałe zakładki w tym samym stylu."
 }

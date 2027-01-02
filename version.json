@@ -1,7 +1,7 @@
 {
- "versionCode": 207,
- "version": "2.07p",
- "file": "TachoView-2.07p.apk",
- "sha256": "ccab813f1e4ed271af9c242dbd086e8039fc4758a2b31ff72e72f8a28bd24b1f",
- "notes": "Wygląd Sprytny Busiarz jest teraz domyślny. Stary można włączyć w Ustawieniach."
+ "versionCode": 208,
+ "version": "2.08p",
+ "file": "TachoView-2.08p.apk",
+ "sha256": "5dd347ca5cd431b763f2624ce53309b29e9df08956ec4b468ae319375e2ec9bb",
+ "notes": "Pogoda w pierścieniu na karcie Jazda (słońce, księżyc, chmury, deszcz z wycieraczkami, śnieg). Poprawka: bez fałszywego promu, gdy jesteś już w UK."
 }

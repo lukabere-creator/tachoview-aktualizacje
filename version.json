@@ -1,7 +1,7 @@
 {
- "versionCode": 203,
- "version": "2.03p",
- "file": "TachoView-2.03p.apk",
- "sha256": "642deee2ea515d4fd7bb5853c5424b4a9f6eb58791151e1d1fb61fce95c0e968",
- "notes": "Nowy ekran startowy z przyciskiem No to jedziemy: sam sprawdza tachograf, a bez niego przechodzi do pracy bez tachografu."
+ "versionCode": 204,
+ "version": "2.04p",
+ "file": "TachoView-2.04p.apk",
+ "sha256": "8365d45b360076257f71794b71d08d1f34fc2bd95d060ca9133e516ae91334b9",
+ "notes": "Ekran startowy na cały ekran."
 }

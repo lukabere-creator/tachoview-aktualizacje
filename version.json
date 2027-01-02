@@ -1,7 +1,7 @@
 {
- "versionCode": 204,
- "version": "2.04p",
- "file": "TachoView-2.04p.apk",
- "sha256": "8365d45b360076257f71794b71d08d1f34fc2bd95d060ca9133e516ae91334b9",
- "notes": "Ekran startowy na cały ekran."
+ "versionCode": 205,
+ "version": "2.05p",
+ "file": "TachoView-2.05p.apk",
+ "sha256": "c0fc5554076b51c9e054ad2efb3127e7a7beb4368f4391e192f62eb86cb7b9c0",
+ "notes": "Po odebraniu papierów i po ruszeniu program sam wraca z IBF na Jazdę albo Przerwę. Ikony i nazwy na kartach wyśrodkowane."
 }

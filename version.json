@@ -1,7 +1,7 @@
 {
- "versionCode": 175,
- "version": "1.75p",
- "file": "TachoView-1.75p.apk",
- "sha256": "5c30f527267c695419dc13983e5a5cc74e477ddf298bd62cb12b2471505ee0a9",
- "notes": "Nowa zakładka IBF: GMR i vouchery ATA, miejsce na parkingu, SMS-y z IBF, przypomnienie o młotkach i pytanie o papiery przed ruszeniem."
+ "versionCode": 176,
+ "version": "1.76p",
+ "file": "TachoView-1.76p.apk",
+ "sha256": "c5cdceb13b834cc2109fdb2b82c8f54ff8a8320b86c981bbc253c992c70b12cd",
+ "notes": "Karnet ATA: przy zleceniu na karnecie na Trasie pojawiają się cło francuskie (port Calais) i IBF Sevington, także gdy plan ich nie zawiera. Vouchery w zakładce IBF w pełnej wysokości."
 }

@@ -1,7 +1,7 @@
 {
- "versionCode": 176,
- "version": "1.76p",
- "file": "TachoView-1.76p.apk",
- "sha256": "c5cdceb13b834cc2109fdb2b82c8f54ff8a8320b86c981bbc253c992c70b12cd",
- "notes": "Karnet ATA: przy zleceniu na karnecie na Trasie pojawiają się cło francuskie (port Calais) i IBF Sevington, także gdy plan ich nie zawiera. Vouchery w zakładce IBF w pełnej wysokości."
+ "versionCode": 200,
+ "version": "2.0p",
+ "file": "TachoView-2.0p.apk",
+ "sha256": "abbd02487ee3eff7d927626cce16c828d6d570d66073ea8fe451928e8d6d1e98",
+ "notes": "Nowy wygląd 2.0 „Sprytny Busiarz” do testów. Włączysz go w Ustawieniach: Zmień wygląd na nową wersję. Stary wygląd zostaje."
 }

@@ -1,7 +1,7 @@
 {
- "versionCode": 205,
- "version": "2.05p",
- "file": "TachoView-2.05p.apk",
- "sha256": "c0fc5554076b51c9e054ad2efb3127e7a7beb4368f4391e192f62eb86cb7b9c0",
- "notes": "Po odebraniu papierów i po ruszeniu program sam wraca z IBF na Jazdę albo Przerwę. Ikony i nazwy na kartach wyśrodkowane."
+ "versionCode": 206,
+ "version": "2.06p",
+ "file": "TachoView-2.06p.apk",
+ "sha256": "96a5f9bec2579a3732c42b2af6eff5f804b29e2f81d656a0c567cbe42979dfa8",
+ "notes": "O odpoczynek tygodniowy program pyta tylko po wyjęciu karty. Z kartą w tachografie o nic nie pyta."
 }

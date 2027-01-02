@@ -1,7 +1,7 @@
 {
- "versionCode": 211,
- "version": "2.11p",
- "file": "TachoView-2.11p.apk",
- "sha256": "e4c841c9cee5046c1d2206f1a6461b80651611275e32bc269933e81ebbba7882",
- "notes": "Predkosc na plandece busa. Przerwa bez busa, jak wczesniej. Odpoczynek tygodniowy: godziny 24 h i 45 h, pytanie na postoju w sobote. Poprawka przypomnienia o karcie przy tankowaniu."
+ "versionCode": 212,
+ "version": "2.12p",
+ "file": "TachoView-2.12p.apk",
+ "sha256": "74b3263d69b916ddb8e47b5b3c9a6094e2f928aa5739cf578df5e47e4ba7ccce",
+ "notes": "Przerwa pokazuje odpoczynek tygodniowy. Godziny 24 h i 45 h liczone od zatrzymania. Wolne pojawia sie po 10 minutach. Bez tachografu znika napis na tablicy."
 }

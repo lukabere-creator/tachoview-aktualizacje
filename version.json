@@ -1,7 +1,7 @@
 {
- "versionCode": 209,
- "version": "2.09p",
- "file": "TachoView-2.09p.apk",
- "sha256": "af98caad75724b6ed8cd22eaa6c3da74601abb99df19ac187a69037704a0e4e9",
- "notes": "Nowy wygląd z Twojej grafiki: karta Jazda z pogodą i temperaturą, drewniane tabliczki, pozostałe zakładki w tym samym stylu."
+ "versionCode": 210,
+ "version": "2.10p",
+ "file": "TachoView-2.10p.apk",
+ "sha256": "cda2e48c1dbdeecfc7515fcae21d235c2a29221c0a7245d96ba50304ad53bd00",
+ "notes": "Nowy pościg: bus ucieka przed radiowozem. Prędkość tylko w jednostkach kraju. Bus przed pierścieniem, tablica na busie, Przerwa w nowym stylu, start od zakładki Jazda."
 }

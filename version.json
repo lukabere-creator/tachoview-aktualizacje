@@ -1,7 +1,7 @@
 {
- "versionCode": 206,
- "version": "2.06p",
- "file": "TachoView-2.06p.apk",
- "sha256": "96a5f9bec2579a3732c42b2af6eff5f804b29e2f81d656a0c567cbe42979dfa8",
- "notes": "O odpoczynek tygodniowy program pyta tylko po wyjęciu karty. Z kartą w tachografie o nic nie pyta."
+ "versionCode": 207,
+ "version": "2.07p",
+ "file": "TachoView-2.07p.apk",
+ "sha256": "ccab813f1e4ed271af9c242dbd086e8039fc4758a2b31ff72e72f8a28bd24b1f",
+ "notes": "Wygląd Sprytny Busiarz jest teraz domyślny. Stary można włączyć w Ustawieniach."
 }

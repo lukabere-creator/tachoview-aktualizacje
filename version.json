@@ -1,7 +1,7 @@
 {
- "versionCode": 210,
- "version": "2.10p",
- "file": "TachoView-2.10p.apk",
- "sha256": "cda2e48c1dbdeecfc7515fcae21d235c2a29221c0a7245d96ba50304ad53bd00",
- "notes": "Nowy pościg: bus ucieka przed radiowozem. Prędkość tylko w jednostkach kraju. Bus przed pierścieniem, tablica na busie, Przerwa w nowym stylu, start od zakładki Jazda."
+ "versionCode": 211,
+ "version": "2.11p",
+ "file": "TachoView-2.11p.apk",
+ "sha256": "e4c841c9cee5046c1d2206f1a6461b80651611275e32bc269933e81ebbba7882",
+ "notes": "Predkosc na plandece busa. Przerwa bez busa, jak wczesniej. Odpoczynek tygodniowy: godziny 24 h i 45 h, pytanie na postoju w sobote. Poprawka przypomnienia o karcie przy tankowaniu."
 }
